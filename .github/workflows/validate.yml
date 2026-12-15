@@ -1,4 +1,4 @@
-# Guardrails for the v2 architecture. Deliberately plain: greps, two short Python checks and a
+# Guardrails for the v2 architecture. Deliberately plain: greps, one short Python check and a
 # manifest check — no third-party actions beyond checkout, no dependencies to keep up to date.
 name: validate
 on:
