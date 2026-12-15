@@ -64,7 +64,7 @@ claude
 
 Claude Code reads `CLAUDE.md` and becomes The Architect. Same interview, same gates, same output — blueprints land in `./blueprints/` inside the clone. The slash commands and subagents are plugin-only; clone mode runs the same flow conversationally.
 
-**Prerequisites:** [Claude Code](https://claude.com/claude-code) and a Claude subscription. Nothing else.
+**Prerequisites:** [Claude Code](https://claude.com/claude-code) and a model to run it on — a Claude subscription, or an Ollama plan behind Claude Code's local proxy (the dual-provider launchers of [ai-coding-playbook](https://github.com/Facta-Dev/ai-coding-playbook) work out of the box: `claude-ollama` and `claude-anthropic` share one config set, and the interview and its subagents resolve through whatever provider the session runs on). Nothing else.
 
 ### Pick your path: quick or full
 
